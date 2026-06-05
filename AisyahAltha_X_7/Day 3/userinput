@@ -1,0 +1,33 @@
+# Python program to draw shapes based on user input pattern
+# using turtle Programming
+import turtle
+import time
+import random
+
+print("This program draws shapes based on the number you enter in a uniform pattern.")
+num_str = input("Enter the side number of the shape you want to draw: ")
+if num_str.isdigit():
+    squares = int(num_str)
+    angle = 180 - 180 * (squares - 2) / squares
+
+    turtle.up()
+    turtle.setpos(0, 0)
+
+    for x in range(squares):
+        turtle.color(random.random(), random.random(), random.random())
+        turtle.pendown()
+        turtle.begin_fill()
+
+        for _ in range(squares):
+            turtle.forward(40)
+            turtle.left(angle)
+
+        turtle.end_fill()
+        turtle.penup()
+        turtle.forward(50)  # Menempatkan posisi untuk shape berikutnya
+        turtle.setheading(0)
+
+    time.sleep(11)
+    turtle.bye()
+else:
+    print("Input harus berupa angka.")

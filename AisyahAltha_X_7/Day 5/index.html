@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Azkha Ghaisan Hendrina</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            padding:20px;
+        }
+
+        .card{
+            width:800px;
+            max-width:100%;
+            background:rgba(255,255,255,0.15);
+            backdrop-filter: blur(12px);
+            border-radius:25px;
+            padding:35px;
+            color:white;
+            box-shadow:0 10px 30px rgba(0,0,0,0.25);
+            border:1px solid rgba(255,255,255,0.3);
+        }
+
+        .header{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .profile-img{
+            width:130px;
+            height:130px;
+            border-radius:50%;
+            background:white;
+            margin:auto;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:60px;
+            color:#4facfe;
+            font-weight:bold;
+        }
+
+        h1{
+            margin-top:15px;
+            font-size:32px;
+        }
+
+        .subtitle{
+            opacity:0.9;
+            margin-top:5px;
+        }
+
+        .info-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:20px;
+            margin-top:25px;
+        }
+
+        .box{
+            background:rgba(255,255,255,0.15);
+            padding:18px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+
+        .box:hover{
+            transform:translateY(-5px);
+            background:rgba(255,255,255,0.25);
+        }
+
+        .box h3{
+            margin-bottom:10px;
+        }
+
+        .experience{
+            margin-top:20px;
+            background:rgba(255,255,255,0.15);
+            padding:20px;
+            border-radius:15px;
+        }
+
+        .experience ul{
+            margin-left:20px;
+            margin-top:10px;
+        }
+
+        .experience li{
+            margin-bottom:8px;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:25px;
+            opacity:0.8;
+        }
+
+        @media(max-width:600px){
+            .info-grid{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <div class="header">
+            <div class="profile-img">A</div>
+            <h1>Azkha Ghaisan Hendrina</h1>
+            <p class="subtitle">✨ Personal Profile ✨</p>
+        </div>
+
+        <div class="info-grid">
+
+            <div class="box">
+                <h3>🎯 Hobi</h3>
+                <p>Bermain game, coding, membaca buku, dan berolahraga.</p>
+            </div>
+
+            <div class="box">
+                <h3>🏠 Tempat Tinggal</h3>
+                <p>Jawa Barat, Indonesia</p>
+            </div>
+
+            <div class="box">
+                <h3>🎂 Tanggal Lahir</h3>
+                <p>12 Mei 2007</p>
+            </div>
+
+            <div class="box">
+                <h3>📚 Keahlian</h3>
+                <p>HTML, CSS, desain web dasar, dan teknologi informasi.</p>
+            </div>
+
+        </div>
+
+        <div class="experience">
+            <h3>💼 Pengalaman</h3>
+            <ul>
+                <li>Membuat website profil pribadi menggunakan HTML & CSS.</li>
+                <li>Mengerjakan proyek tugas sekolah berbasis teknologi.</li>
+                <li>Belajar dan mengembangkan keterampilan pemrograman web.</li>
+                <li>Berpartisipasi dalam kegiatan organisasi dan kerja tim.</li>
+            </ul>
+        </div>
+
+        <footer>
+            © 2026 | Dibuat oleh Azkha Ghaisan Hendrina
+        </footer>
+
+    </div>
+
+</body>
+</html>
